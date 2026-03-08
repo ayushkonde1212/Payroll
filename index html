@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Payroll Wallet</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<div class="menuBtn" onclick="toggleMenu()">☰</div>
+
+<div class="logo">
+Payroll
+</div>
+
+<div class="profile">
+👤
+</div>
+
+</header>
+
+<div class="walletBar">
+
+<div class="coinBox">
+
+<p>AYU Coins</p>
+<h2 id="balance">1000</h2>
+
+</div>
+
+</div>
+
+<nav id="menu">
+
+<button onclick="openPage('home')">🏠 Home</button>
+<button onclick="openPage('wallet')">💰 Wallet</button>
+<button onclick="openPage('send')">💸 Send</button>
+<button onclick="openPage('products')">🛒 Products</button>
+<button onclick="openPage('stats')">📊 Stats</button>
+
+</nav>
+
+<main>
+
+<section id="home" class="page active">
+
+<h2>Dashboard</h2>
+
+<button class="loanBtn" onclick="loan()">Take Loan</button>
+
+<button class="actionBtn" onclick="openPage('send')">
+Send Coins
+</button>
+
+</section>
+
+<section id="wallet" class="page">
+
+<h2>Wallet</h2>
+
+<div class="card">
+
+<h3>Balance</h3>
+
+<h1 id="walletBalance">1000</h1>
+
+</div>
+
+<h3>Transactions</h3>
+
+<ul id="transactions"></ul>
+
+</section>
+
+<section id="send" class="page">
+
+<h2>Send AYU Coins</h2>
+
+<input id="receiver" placeholder="Receiver Name">
+
+<input id="amount" type="number" placeholder="Amount">
+
+<button onclick="sendCoins()">Send</button>
+
+</section>
+
+<section id="products" class="page">
+
+<h2>Store</h2>
+
+<div class="product">
+
+<h3>Premium Badge</h3>
+<p>200 AYU</p>
+<button onclick="buy(200,'Premium Badge')">Buy</button>
+
+</div>
+
+<div class="product">
+
+<h3>VIP Pass</h3>
+<p>500 AYU</p>
+<button onclick="buy(500,'VIP Pass')">Buy</button>
+
+</div>
+
+<div class="product">
+
+<h3>Elite Kit</h3>
+<p>800 AYU</p>
+<button onclick="buy(800,'Elite Kit')">Buy</button>
+
+</div>
+
+</section>
+
+<section id="stats" class="page">
+
+<h2>Stats</h2>
+
+<div class="stat">
+Total Balance: <span id="statBalance"></span>
+</div>
+
+<div class="stat">
+Loans Taken: <span id="loanStat"></span>
+</div>
+
+</section>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
